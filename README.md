@@ -88,10 +88,6 @@ Power BI Desktop, Power Query, DAX (CALCULATE, DIVIDE, AVERAGEX, DATEDIFF, RANKX
 - `Dim_Driver.csv` — 20 drivers
 - `Dim_Depot.csv` — 5 depot locations with coordinates
 
-## Screenshots
-
-*(Add screenshots of all 4 pages here after uploading)*
-
 ## Author
 
 Brindasri R — [GitHub](https://github.com/brindasri-r) | [LinkedIn](https://www.linkedin.com/in/brindasri-r)
